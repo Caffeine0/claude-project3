@@ -1,0 +1,23 @@
+# Keil MDK
+*.uvoptx
+*.uvprojx
+*.htm
+*.lap
+*.plg
+*.log
+
+# Output
+Output/
+listing/
+*.hex
+*.bin
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+*.swp
+*.swo
